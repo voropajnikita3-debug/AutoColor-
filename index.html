@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Покраска авто в Славянске-на-Кубани | AutoColor СНК</title>
+
+<meta name="description" content="Профессиональная покраска автомобилей в Славянске-на-Кубани. Полная покраска авто, кузовной ремонт, подбор цвета, полировка кузова и восстановление после ДТП. AutoColor СНК.">
+
+<meta name="keywords" content="покраска авто СНК, покраска авто Славянск-на-Кубани, кузовной ремонт СНК, покрасить машину СНК, полировка авто СНК">
+
+<meta name="robots" content="index, follow">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+}
+
+img{
+width:100%;
+display:block;
+}
+
+section{
+padding:120px 8%;
+position:relative;
+}
+
+.background-glow{
+position:fixed;
+width:700px;
+height:700px;
+background:radial-gradient(circle,#ff2b2b20 0%,transparent 70%);
+top:-200px;
+right:-200px;
+z-index:-1;
+filter:blur(60px);
+}
+
+.background-glow2{
+position:fixed;
+width:700px;
+height:700px;
+background:radial-gradient(circle,#ffffff08 0%,transparent 70%);
+bottom:-300px;
+left:-300px;
+z-index:-1;
+filter:blur(60px);
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:22px 8%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:rgba(0,0,0,.72);
+backdrop-filter:blur(20px);
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,.05);
+}
+
+.logo{
+font-size:30px;
+font-weight:900;
+letter-spacing:1px;
+}
+
+.logo span{
+color:#ff2b2b;
+}
+
+nav{
+display:flex;
+gap:38px;
+}
+
+nav a{
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff2b2b;
+}
+
+.header-btn{
+padding:15px 28px;
+border-radius:14px;
+background:linear-gradient(135deg,#ff2b2b,#ff5c5c);
+color:white;
+font-weight:700;
+box-shadow:0 10px 35px rgba(255,43,43,.3);
+transition:.4s;
+}
+
+.header-btn:hover{
+transform:translateY(-4px);
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+background:
+linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.88)),
+url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1800');
+
+background-size:cover;
+background-position:center;
+overflow:hidden;
+}
+
+.hero-content{
+max-width:850px;
+animation:fadeUp 1.2s ease;
+}
+
+.premium{
+display:inline-block;
+padding:10px 18px;
+border-radius:999px;
+background:rgba(255,43,43,.12);
+border:1px solid rgba(255,43,43,.25);
+color:#ff5b5b;
+font-size:13px;
+font-weight:700;
+letter-spacing:2px;
+margin-bottom:24px;
+}
+
+.hero h1{
+font-size:88px;
+line-height:1.02;
+font-weight:900;
+margin-bottom:28px;
+}
+
+.hero p{
+font-size:21px;
+line-height:1.8;
+color:#d0d0d0;
+max-width:760px;
+margin-bottom:45px;
+}
+
+.hero-buttons{
+display:flex;
+gap:22px;
+margin-bottom:65px;
+}
+
+.main-btn{
+padding:20px 38px;
+background:linear-gradient(135deg,#ff2b2b,#ff5b5b);
+border-radius:18px;
+font-weight:700;
+color:white;
+box-shadow:0 10px 35px rgba(255,43,43,.35);
+transition:.4s;
+}
+
+.main-btn:hover{
+transform:translateY(-5px);
+}
+
+.second-btn{
+padding:20px 38px;
+border-radius:18px;
+border:1px solid rgba(255,255,255,.12);
+background:rgba(255,255,255,.04);
+backdrop-filter:blur(12px);
+font-weight:700;
+color:white;
+transition:.4s;
+}
+
+.second-btn:hover{
+background:rgba(255,255,255,.08);
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+max-width:900px;
+}
+
+.glass{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+padding:30px;
+border-radius:26px;
+transition:.45s;
+position:relative;
+overflow:hidden;
+}
+
+.glass::before{
+content:'';
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(90deg,transparent,rgba(255,255,255,.08),transparent);
+transition:.8s;
+}
+
+.glass:hover::before{
+left:100%;
+}
+
+.glass:hover{
+transform:translateY(-10px);
+border-color:#ff2b2b;
+box-shadow:0 20px 40px rgba(255,43,43,.12);
+}
+
+.stat-top{
+font-size:56px;
+font-weight:900;
+color:#ff2b2b;
+margin-bottom:16px;
+}
+
+.stat-line{
+width:65px;
+height:4px;
+border-radius:999px;
+background:#ff2b2b;
+margin-bottom:18px;
+}
+
+.glass span{
+color:#bdbdbd;
+line-height:1.7;
+}
+
+.title{
+text-align:center;
+margin-bottom:70px;
+}
+
+.title h2{
+font-size:56px;
+font-weight:900;
+margin-bottom:18px;
+}
+
+.title p{
+max-width:800px;
+margin:auto;
+line-height:1.8;
+color:#9f9f9f;
+}
+
+.cards,
+.services-grid,
+.review-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:28px;
+}
+
+.card,
+.service-card,
+.review{
+background:rgba(255,255,255,.03);
+border:1px solid rgba(255,255,255,.06);
+border-radius:28px;
+padding:38px;
+transition:.45s;
+position:relative;
+overflow:hidden;
+backdrop-filter:blur(18px);
+}
+
+.card::before,
+.service-card::before,
+.review::before{
+content:'';
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(90deg,transparent,rgba(255,255,255,.08),transparent);
+transition:.8s;
+}
+
+.card:hover::before,
+.service-card:hover::before,
+.review:hover::before{
+left:100%;
+}
+
+.card:hover,
+.service-card:hover,
+.review:hover{
+transform:translateY(-12px);
+border-color:#ff2b2b;
+box-shadow:0 25px 50px rgba(255,43,43,.12);
+}
+
+.card-icon{
+font-size:42px;
+margin-bottom:24px;
+}
+
+.card h3,
+.service-card h3{
+font-size:28px;
+margin-bottom:18px;
+}
+
+.card p,
+.service-card p,
+.review p{
+color:#bdbdbd;
+line-height:1.9;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:22px;
+}
+
+.gallery-item{
+position:relative;
+overflow:hidden;
+border-radius:28px;
+}
+
+.gallery-item img{
+height:360px;
+object-fit:cover;
+transition:.6s;
+}
+
+.gallery-item:hover img{
+transform:scale(1.08);
+}
+
+.gallery-overlay{
+position:absolute;
+left:0;
+right:0;
+bottom:0;
+padding:28px;
+background:linear-gradient(180deg,transparent,rgba(0,0,0,.92));
+}
+
+.gallery-overlay h3{
+font-size:26px;
+margin-bottom:10px;
+}
+
+.gallery-overlay span{
+color:#d0d0d0;
+}
+
+.process{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:24px;
+}
+
+.step{
+padding:35px;
+background:#0f0f0f;
+border-radius:24px;
+border:1px solid rgba(255,255,255,.06);
+}
+
+.step-number{
+font-size:54px;
+font-weight:900;
+color:#ff2b2b;
+opacity:.35;
+margin-bottom:16px;
+}
+
+.step h3{
+font-size:24px;
+margin-bottom:14px;
+}
+
+.step p{
+line-height:1.8;
+color:#bdbdbd;
+}
+
+.stars{
+color:#ffd23f;
+font-size:20px;
+margin-bottom:22px;
+}
+
+.review h4{
+margin-top:24px;
+color:#ff5b5b;
+}
+
+.seo-box{
+display:grid;
+grid-template-columns:1.2fr .9fr;
+gap:40px;
+background:rgba(255,255,255,.03);
+border:1px solid rgba(255,255,255,.06);
+border-radius:38px;
+padding:50px;
+backdrop-filter:blur(18px);
+}
+
+.seo-mini{
+display:inline-block;
+padding:10px 18px;
+background:rgba(255,43,43,.12);
+border:1px solid rgba(255,43,43,.25);
+border-radius:999px;
+color:#ff5b5b;
+font-size:13px;
+font-weight:700;
+letter-spacing:2px;
+margin-bottom:24px;
+}
+
+.seo-left h2{
+font-size:58px;
+line-height:1.05;
+margin-bottom:28px;
+}
+
+.seo-left p{
+line-height:1.9;
+color:#c2c2c2;
+margin-bottom:20px;
+}
+
+.seo-right{
+display:flex;
+flex-direction:column;
+gap:22px;
+}
+
+.seo-card{
+background:#111;
+border:1px solid rgba(255,255,255,.06);
+padding:32px;
+border-radius:24px;
+transition:.4s;
+}
+
+.seo-card:hover{
+transform:translateY(-8px);
+border-color:#ff2b2b;
+}
+
+.seo-number{
+font-size:42px;
+font-weight:900;
+color:#ff2b2b;
+opacity:.35;
+margin-bottom:14px;
+}
+
+.seo-card h3{
+font-size:24px;
+margin-bottom:14px;
+}
+
+.seo-card p{
+color:#bdbdbd;
+line-height:1.8;
+}
+
+.contact-wrapper{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.contact-info{
+background:rgba(255,255,255,.03);
+border:1px solid rgba(255,255,255,.06);
+border-radius:28px;
+padding:45px;
+backdrop-filter:blur(18px);
+}
+
+.contact-badge{
+display:inline-block;
+padding:10px 18px;
+border-radius:999px;
+background:rgba(255,43,43,.12);
+border:1px solid rgba(255,43,43,.25);
+color:#ff5b5b;
+font-size:13px;
+font-weight:700;
+letter-spacing:2px;
+margin-bottom:22px;
+}
+
+.contact-info h3{
+font-size:42px;
+margin-bottom:22px;
+}
+
+.contact-info p{
+line-height:1.8;
+color:#bdbdbd;
+margin-bottom:30px;
+}
+
+.contact-item{
+margin-bottom:22px;
+font-size:18px;
+color:#d0d0d0;
+}
+
+.messengers{
+display:flex;
+gap:18px;
+margin-top:34px;
+}
+
+.messengers a{
+width:65px;
+height:65px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+background:#171717;
+font-size:26px;
+transition:.4s;
+}
+
+.messengers a:hover{
+background:#ff2b2b;
+transform:translateY(-5px);
+}
+
+.route-btn{
+display:inline-block;
+margin-top:38px;
+padding:20px 36px;
+background:linear-gradient(135deg,#ff2b2b,#ff5757);
+border-radius:18px;
+font-weight:700;
+color:white;
+box-shadow:0 10px 35px rgba(255,43,43,.35);
+}
+
+.map-wrapper{
+position:relative;
+}
+
+iframe{
+width:100%;
+height:100%;
+min-height:520px;
+border:none;
+border-radius:28px;
+}
+
+.map-card{
+position:absolute;
+left:25px;
+bottom:25px;
+background:rgba(0,0,0,.78);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+padding:18px 24px;
+border-radius:18px;
+font-weight:600;
+}
+
+.form{
+max-width:780px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:22px;
+}
+
+.form input,
+.form textarea{
+background:#101010;
+border:1px solid rgba(255,255,255,.08);
+padding:24px;
+border-radius:20px;
+color:white;
+font-size:16px;
+outline:none;
+transition:.3s;
+}
+
+.form input:focus,
+.form textarea:focus{
+border-color:#ff2b2b;
+}
+
+.form textarea{
+min-height:180px;
+resize:none;
+}
+
+.form button{
+padding:24px;
+border:none;
+border-radius:20px;
+background:linear-gradient(135deg,#ff2b2b,#ff5a5a);
+color:white;
+font-size:18px;
+font-weight:800;
+cursor:pointer;
+transition:.4s;
+box-shadow:0 10px 35px rgba(255,43,43,.35);
+}
+
+.form button:hover{
+transform:translateY(-4px);
+}
+
+footer{
+padding:70px 8%;
+border-top:1px solid rgba(255,255,255,.06);
+text-align:center;
+}
+
+footer h3{
+font-size:38px;
+margin-bottom:18px;
+}
+
+footer p{
+color:#909090;
+line-height:1.8;
+}
+
+.fade{
+opacity:0;
+transform:translateY(70px);
+transition:1s;
+}
+
+.fade.active{
+opacity:1;
+transform:translateY(0);
+}
+
+.mobile-call{
+display:none;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(80px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:1000px){
+
+.hero h1{
+font-size:58px;
+}
+
+.contact-wrapper,
+.seo-box{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+
+.title h2{
+font-size:40px;
+}
+
+.hero-buttons{
+flex-direction:column;
+}
+
+.gallery-item img{
+height:280px;
+}
+
+.seo-left h2{
+font-size:42px;
+}
+
+}
+
+@media(max-width:700px){
+
+section{
+padding:90px 6%;
+}
+
+.hero{
+padding-top:120px;
+}
+
+.hero h1{
+font-size:44px;
+line-height:1.1;
+}
+
+.hero p{
+font-size:17px;
+}
+
+.logo{
+font-size:24px;
+}
+
+.header-btn{
+display:none;
+}
+
+.title h2{
+font-size:34px;
+}
+
+.glass{
+padding:24px;
+}
+
+.stat-top{
+font-size:42px;
+}
+
+.gallery-overlay h3{
+font-size:22px;
+}
+
+.contact-info{
+padding:32px;
+}
+
+.contact-info h3{
+font-size:32px;
+}
+
+.seo-left h2{
+font-size:34px;
+}
+
+.map-card{
+left:15px;
+right:15px;
+bottom:15px;
+font-size:14px;
+text-align:center;
+}
+
+.mobile-call{
+position:fixed;
+left:20px;
+right:20px;
+bottom:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:18px;
+border-radius:18px;
+background:linear-gradient(135deg,#ff2b2b,#ff5b5b);
+color:white;
+font-weight:800;
+z-index:999;
+box-shadow:0 10px 35px rgba(255,43,43,.35);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="background-glow"></div>
+<div class="background-glow2"></div>
+
+<header>
+
+<div class="logo">
+AutoColor <span>СНК</span>
+</div>
+
+<nav>
+<a href="#services">Услуги</a>
+<a href="#works">Работы</a>
+<a href="#reviews">Отзывы</a>
+<a href="#contacts">Контакты</a>
+</nav>
+
+<a href="tel:+79999999999" class="header-btn">
+Позвонить
+</a>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="premium">
+ПРЕМИАЛЬНАЯ ПОКРАСКА АВТО
+</div>
+
+<h1>
+Покраска авто<br>
+в Славянске-на-Кубани
+</h1>
+
+<p>
+AutoColor СНК — профессиональный центр покраски автомобилей,
+где сочетаются премиальные материалы, современная покрасочная камера,
+точный подбор цвета и внимание к каждой детали.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#form" class="main-btn">
+Рассчитать стоимость
+</a>
+
+<a href="#works" class="second-btn">
+Смотреть работы
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat glass">
+<div class="stat-top">10+</div>
+<div class="stat-line"></div>
+<span>лет опыта в покраске автомобилей</span>
+</div>
+
+<div class="stat glass">
+<div class="stat-top">500+</div>
+<div class="stat-line"></div>
+<span>успешно окрашенных автомобилей</span>
+</div>
+
+<div class="stat glass">
+<div class="stat-top">5.0</div>
+<div class="stat-line"></div>
+<span>средняя оценка клиентов</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="fade">
+
+<div class="title">
+<h2>Почему выбирают AutoColor СНК</h2>
+
+<p>
+Мы создаем не просто покраску автомобиля, а результат,
+который выглядит как новый автомобиль из салона.
+</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<div class="card-icon">🎨</div>
+<h3>Точный подбор цвета</h3>
+<p>
+Используем профессиональное оборудование для идеального
+попадания в оттенок даже на сложных цветах и металлике.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🚘</div>
+<h3>Покрасочная камера</h3>
+<p>
+Современная камера без пыли и мусора позволяет получить
+идеально ровное лакокрасочное покрытие.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🛡️</div>
+<h3>Гарантия качества</h3>
+<p>
+Контролируем каждый этап работ и используем только
+качественные материалы премиального уровня.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="services" class="fade">
+
+<div class="title">
+<h2>Наши услуги</h2>
+
+<p>
+Профессиональный кузовной ремонт и покраска автомобилей
+в Славянске-на-Кубани с гарантией результата.
+</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+<h3>Полная покраска авто</h3>
+<p>
+Полное обновление кузова автомобиля с премиальными материалами
+и глубоким зеркальным блеском.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Покраска деталей</h3>
+<p>
+Покраска бамперов, дверей, крыльев, капотов и других элементов кузова.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Кузовной ремонт</h3>
+<p>
+Восстановление геометрии автомобиля и ремонт после ДТП.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Полировка кузова</h3>
+<p>
+Удаление царапин, восстановление блеска и защита лакокрасочного покрытия.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="works" class="fade">
+
+<div class="title">
+<h2>Наши работы</h2>
+
+<p>
+Каждый автомобиль проходит полный контроль качества,
+а результат выглядит как премиальная заводская покраска.
+</p>
+</div>
+
+<div class="gallery">
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=1400">
+<div class="gallery-overlay">
+<h3>Полная покраска BMW</h3>
+<span>Глубокий черный металлик</span>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?q=80&w=1400">
+<div class="gallery-overlay">
+<h3>Кузовной ремонт Mercedes</h3>
+<span>Восстановление после ДТП</span>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?q=80&w=1400">
+<div class="gallery-overlay">
+<h3>Покраска Toyota Camry</h3>
+<span>Полировка и защита кузова</span>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?q=80&w=1400">
+<div class="gallery-overlay">
+<h3>Покраска деталей</h3>
+<span>Точный подбор цвета</span>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="fade">
+
+<div class="title">
+<h2>Как проходит работа</h2>
+
+<p>
+Прозрачный и понятный процесс позволяет клиенту быть уверенным
+в результате на каждом этапе.
+</p>
+</div>
+
+<div class="process">
+
+<div class="step">
+<div class="step-number">01</div>
+<h3>Осмотр автомобиля</h3>
+<p>
+Проводим диагностику кузова и обсуждаем все детали будущей работы.
+</p>
+</div>
+
+<div class="step">
+<div class="step-number">02</div>
+<h3>Подготовка кузова</h3>
+<p>
+Удаляем дефекты, выравниваем поверхность и подготавливаем автомобиль.
+</p>
+</div>
+
+<div class="step">
+<div class="step-number">03</div>
+<h3>Подбор цвета</h3>
+<p>
+Точный компьютерный подбор оттенка для идеального совпадения цвета.
+</p>
+</div>
+
+<div class="step">
+<div class="step-number">04</div>
+<h3>Покраска и полировка</h3>
+<p>
+Покраска в профессиональной камере и финальная полировка кузова.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews" class="fade">
+
+<div class="title">
+<h2>Отзывы клиентов</h2>
+
+<p>
+Доверие клиентов — главный показатель качества нашей работы.
+</p>
+</div>
+
+<div class="review-grid">
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+Красили BMW после ДТП. Сделали настолько качественно,
+что визуально машина стала лучше, чем была до аварии.
+Отличный сервис и профессиональный подход.
+</p>
+
+<h4>Александр • BMW 5 Series</h4>
+
+</div>
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+Делал полную покраску Mercedes. Очень понравилось отношение,
+качество материалов и результат. Цвет подобрали идеально.
+</p>
+
+<h4>Игорь • Mercedes E-Class</h4>
+
+</div>
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+Лучший сервис по покраске авто в Славянске-на-Кубани.
+Сделали быстро, аккуратно и действительно премиально.
+</p>
+
+<h4>Владимир • Toyota Camry</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="fade">
+
+<div class="seo-box">
+
+<div class="seo-left">
+
+<div class="seo-mini">
+ПРЕМИАЛЬНАЯ ПОКРАСКА АВТО
+</div>
+
+<h2>
+Покраска автомобилей<br>
+в Славянске-на-Кубани
+</h2>
+
+<p>
+AutoColor СНК — профессиональный центр покраски автомобилей,
+где используются современные технологии, качественные материалы
+и профессиональная покрасочная камера.
+</p>
+
+<p>
+Мы выполняем полную покраску автомобилей, локальный ремонт,
+восстановление после ДТП, полировку кузова и подбор цвета
+с максимальной точностью.
+</p>
+
+<p>
+Если вы ищете где покрасить автомобиль в Славянске-на-Кубани —
+AutoColor СНК предлагает действительно премиальный уровень качества,
+аккуратную работу и результат, который выглядит дорого.
+</p>
+
+</div>
+
+<div class="seo-right">
+
+<div class="seo-card">
+<div class="seo-number">01</div>
+<h3>Точный подбор цвета</h3>
+<p>
+Современное оборудование позволяет идеально попадать в оттенок.
+</p>
+</div>
+
+<div class="seo-card">
+<div class="seo-number">02</div>
+<h3>Покрасочная камера</h3>
+<p>
+Чистое помещение без пыли для идеального покрытия.
+</p>
+</div>
+
+<div class="seo-card">
+<div class="seo-number">03</div>
+<h3>Гарантия результата</h3>
+<p>
+Контроль качества на каждом этапе работ.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contacts" class="fade">
+
+<div class="title">
+<h2>Контакты</h2>
+
+<p>
+Приезжайте в AutoColor СНК или постройте маршрут
+до нашего центра покраски автомобилей.
+</p>
+</div>
+
+<div class="contact-wrapper">
+
+<div class="contact-info">
+
+<div class="contact-badge">
+AUTO PAINT CENTER
+</div>
+
+<h3>AutoColor СНК</h3>
+
+<p>
+Премиальный сервис покраски автомобилей
+в Славянске-на-Кубани.
+</p>
+
+<div class="contact-item">
+📞 +7 (999) 999-99-99
+</div>
+
+<div class="contact-item">
+📍 ул. Ленина 120, Славянск-на-Кубани
+</div>
+
+<div class="contact-item">
+🕒 Ежедневно: 09:00 — 20:00
+</div>
+
+<div class="messengers">
+
+<a href="#">
+💬
+</a>
+
+<a href="#">
+✈️
+</a>
+
+</div>
+
+<a
+href="https://www.google.com/maps?q=Славянск-на-Кубани+ул+Ленина+120"
+target="_blank"
+class="route-btn"
+>
+Построить маршрут
+</a>
+
+</div>
+
+<div class="map-wrapper">
+
+<iframe
+src="https://maps.google.com/maps?q=Славянск-на-Кубани+ул+Ленина+120&t=&z=15&ie=UTF8&iwloc=&output=embed"
+loading="lazy">
+</iframe>
+
+<div class="map-card">
+📍 AutoColor СНК • ул. Ленина 120
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="form" class="fade">
+
+<div class="title">
+<h2>Оставить заявку</h2>
+
+<p>
+Оставьте заявку и получите предварительный расчет стоимости покраски автомобиля.
+</p>
+</div>
+
+<form class="form">
+
+<input type="text" placeholder="Ваше имя">
+
+<input type="tel" placeholder="Телефон">
+
+<input type="text" placeholder="Марка автомобиля">
+
+<textarea placeholder="Что нужно сделать?"></textarea>
+
+<button type="submit">
+Получить расчет стоимости
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h3>AutoColor СНК</h3>
+
+<p>
+Профессиональная покраска автомобилей
+в Славянске-на-Кубани с премиальным качеством результата.
+</p>
+
+</footer>
+
+<a href="tel:+79999999999" class="mobile-call">
+Позвонить
+</a>
+
+<script>
+
+const observer = new IntersectionObserver((entries)=>{
+entries.forEach((entry)=>{
+if(entry.isIntersecting){
+entry.target.classList.add('active')
+}
+})
+})
+
+document.querySelectorAll('.fade').forEach((el)=>{
+observer.observe(el)
+})
+
+</script>
+
+</body>
+</html>
